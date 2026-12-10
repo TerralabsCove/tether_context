@@ -1,7 +1,7 @@
 ---
 status: active
 owner: John Peng, Steve Lu
-last_reviewed: 2026-11-28
+last_reviewed: 2026-12-10
 ---
 
 # Tether: Project Overview
@@ -12,7 +12,11 @@ Tether is a Terra Labs project for fall 2026. It turns **Cove**, the 7-DOF arm t
 
 In code the robot is called **COVE2**. "Tether" and "COVE2" refer to the same robot.
 
-## Where things stand (as of 2026-11-21)
+## Demo day result (2026-12-03)
+
+- At the demo at Watt Hall B1, Tether was teleoperated and inchwormed successfully. Reported by John on 2026-12-09. No recording or log is linked here yet.
+
+## Where things stood (as of 2026-11-21)
 
 - **Demo day: 12/3, at Watt Hall B1. Be there from 5 PM** (D-051). Goal for the end of Thanksgiving break (11/29): the arm running on the setup (D-050).
 - **Schedule:** day by day in [plans/final-push-schedule.md](../plans/final-push-schedule.md). It is tight and assumes Ming's end effector works the first time.
